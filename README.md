@@ -25,7 +25,7 @@ Of the 23 figures in [`data/claims.csv`](data/claims.csv), 6 were confirmed, 3 w
 - **[Text](docs/survey.md)**: the full text with 29 sources
 - **[Methods](docs/methods.md)**: the mathematics, step by step
 - **[Corrections](docs/corrections.md)**: what was changed and why
-- **[Interactive page](docs/index.html)**: search the figures and try the two calculators (download the file and open it in a browser)
+- **[Interactive page](https://lunganlungpg.github.io/youth-market-trends/)**: search the figures and try the two calculators
 
 ## Use the code
 
