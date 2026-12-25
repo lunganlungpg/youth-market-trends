@@ -1,0 +1,24 @@
+id,topic,region,group,metric,value,low,high,unit,period,n,kind,source,ref,check,check_url,note
+genz_world,people,world,Gen Z,Gen Z population,2.5,,,billion people,2026,,estimate,Industry compilations,,not checked,,
+genz_india,people,India,Gen Z,Gen Z population,406.9,,,million people,mid-2026,,projection,UN World Population Prospects 2024,4,not checked,,
+genz_india_share,people,India,Gen Z,Gen Z share of population,27.6,,,%,mid-2026,,projection,UN World Population Prospects 2024,4,not checked,,
+mill_india,people,India,Millennials,Millennial population,361.8,,,million people,mid-2026,,projection,UN World Population Prospects 2024,4,not checked,,
+mill_india_share,people,India,Millennials,Millennial share of population,24.5,,,%,mid-2026,,projection,UN World Population Prospects 2024,4,not checked,,
+eretail_2025,shopping,India,all,E-retail sales (GMV),65.5,65,66,US$ billion,2025,,estimate,Bain & Company and Flipkart,13,confirmed,https://www.bain.com/insights/how-india-shops-online-2026/,
+eretail_2030,shopping,India,all,"E-retail sales (GMV), forecast",175,170,180,US$ billion,2030,,projection,Bain & Company and Flipkart,13,confirmed,https://www.bain.com/insights/how-india-shops-online-2026/,
+eretail_genz,shopping,India,Gen Z,Gen Z share of e-retail shoppers,42.5,40,45,%,2025,,estimate,Bain & Company and Flipkart,13,confirmed,https://www.bain.com/insights/how-india-shops-online-2026/,
+brands_know,shopping,India,top brands,See the Gen Z opportunity,45,,,%,2026,30,survey,BCG,14,not checked,,"Brands, not people. 45% of 30 is 13.5, so the number of answers must have been different."
+brands_act,shopping,India,top brands,Act on the Gen Z opportunity,15,,,%,2026,30,survey,BCG,14,not checked,,"Brands, not people. 15% of 30 is 4.5, so the number of answers must have been different."
+tiktok_all,search,US,all,Have searched on TikTok,49,,,%,February 2026,807,survey,Adobe Express,22,not checked,,Vendor survey. 53% of the sample were Millennials and 15% Gen Z.
+tiktok_genz,search,US,Gen Z,Have searched on TikTok,65,,,%,February 2026,121,survey,Adobe Express,22,not checked,,Subgroup size worked out as 15% of 807.
+google_genz,search,US,Gen Z,Prefer Google overall,89,,,%,February 2026,121,survey,Adobe Express,22,not checked,,Subgroup size worked out as 15% of 807.
+chatgpt_google,search,world,all,ChatGPT users who also use Google,95,,,%,May 2026,,platform data,Similarweb,20,not checked,,
+chatgpt_india,search,India,all,Monthly users of ChatGPT,160,,,million people,2025,,estimate,Industry compilations,,not checked,,
+ai_visits,search,world,all,Visits to generative AI websites,9.5,,,billion a month,May 2026,,platform data,Similarweb,20,not checked,,Up 70% in a year.
+ai_shop,search,world,all,Already use AI when shopping,31,,,%,2026,,survey,BCG,17,not checked,,
+agent_pr_share,software,world,GitHub accounts,Pull requests started by AI agents,40,,,%,September 2026,,platform data,GitHub Octoverse 2026,29,confirmed,https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/,"""More than 40%"", up from 17% in March 2026."
+agent_pr_count,software,world,GitHub accounts,Pull requests started by AI agents,110,,,million a month,September 2026,,platform data,GitHub Octoverse 2026,29,corrected,https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/,About 6 times the number in March 2026. The survey text mixed up number and share.
+gh_india,software,India,GitHub accounts,Developer accounts,32.0,,,million accounts,September 2026,,platform data,GitHub Octoverse 2026,29,confirmed,https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/,"10.08 million added in a year. Accounts, not people."
+gh_us,software,US,GitHub accounts,Developer accounts,38.3,,,million accounts,September 2026,,platform data,GitHub Octoverse 2026,29,confirmed,https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/,10.30 million added in a year.
+gh_india_2030,software,India,GitHub accounts,"Developer accounts, forecast",57.5,,,million accounts,2030,,projection,GitHub Octoverse 2025,29,corrected,https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/,"Made in 2025, before the growth of 2026."
+gh_us_2030,software,US,GitHub accounts,"Developer accounts, forecast",54.7,,,million accounts,2030,,projection,GitHub Octoverse 2025,29,corrected,https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/,"Made in 2025, before the growth of 2026."
